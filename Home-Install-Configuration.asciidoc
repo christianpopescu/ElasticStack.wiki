@@ -1,1 +1,4 @@
 == Installation and Configuration
+
+Start point :
+https://www.elastic.co/guide/en/elastic-stack/current/installing-elastic-stack.html[Elastic Stack site]
