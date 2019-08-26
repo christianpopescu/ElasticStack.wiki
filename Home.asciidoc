@@ -3,3 +3,5 @@ Welcome to the ElasticStack wiki!
 [Install and configuration](HomeInstallConfiguration)
 
 
+https://github.com/christianpopescu/ElasticStack/wiki/HomeInstallConfiguration
+
