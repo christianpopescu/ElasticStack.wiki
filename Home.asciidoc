@@ -2,7 +2,7 @@ Welcome to the ElasticStack wiki!
 
 [Install and configuration](HomeInstallConfiguration)
 
-link:HomeInstallConfiguration[Docs]
+link:Home-Install-Configuration[Docs]
 
 
 
