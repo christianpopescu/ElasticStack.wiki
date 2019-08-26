@@ -1,7 +1,5 @@
 Welcome to the ElasticStack wiki!
 
-[Install and configuration](HomeInstallConfiguration)
-
 link:Home-Install-Configuration[Docs]
 
 
